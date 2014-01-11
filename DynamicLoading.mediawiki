@@ -6,22 +6,26 @@ DLP, 就是 Dynamic Leech Protect, 动态吸血保护。所谓*动态*，就是�
 
 目前， amule-dlp 有一个开发分支在进行真正可以动态加载的 antiLeech 的开发。本文将介绍如何获得并使用这个开发版本。
 
-*目前 dynamic-load 分支只在 GNU/Linux 下测试。*
 
-*Branch "dynamic-load" is only tested under GCC/Linux at present.*
+* 目前 libantiLeech 只在 GNU/Linux 下测试，但在 Mac OS X 下经过适当修改也可用（我在一年前成功实现过一次，但忘了方法，：-p）。*
+* libantiLeech is only tested under GNU/Linux at present，but can also be used under Mac OS X with proper modification(I have done it successfully one year ago, but I forget how, :-p).*
+
 
 = 获得源代码 =
-动态加载的 amule-dlp 被分为两个部分，一为 amule-dlp, 包括了 amule 代码和用于加载 antiLeech 的代码；另一部分为 antiLeech, 包括绝大多数用于检测吸血骡的代码。我们需要分别取出这两个部分的代码。
+动态加载的 amule-dlp 被分为两个部分，一为 amule-dlp, 包括了 amule 代码和用于加载 libantiLeech 的代码；另一部分为 libantiLeech, 包括绝大多数用于检测吸血骡的代码。我们需要分别取出这两个部分的代码。
 
 == 取出 amule-dlp 代码 ==
 目前版本库的 master 分支正是这个支持动态加载的最新版本，因此使用不加额外参数的 git clone 复制出的本地版本库即可。
 
-== 取出 antiLeech 代码 ==
-antiLeech 代码保存在 [[https://github.com/persmule/amule-dlp.antiLeech]]，代码使用方法也请移步其中查看。
+== 取出 libantiLeech 代码 ==
+libantiLeech 代码保存在 [[https://github.com/persmule/amule-dlp.antiLeech]]，代码使用方法也请移步其中查看。
  
 
 = 编译 amule-dlp =
-您需要分别编译 amule-dlp 和 antiLeech。编译 amule-dlp 的步骤请查阅 [[https://github.com/persmule/amule-dlp/wiki/Installation]]，由于是开发中的分支，我们强烈建议您打开调试功能。
+您需要分别编译 amule-dlp 和 libantiLeech。编译 amule-dlp 的步骤请查阅 [[https://github.com/persmule/amule-dlp/wiki/Installation]]，由于是开发中的分支，我们强烈建议您打开调试功能。
+
+= 编译 libantiLeech =
+请移步[[https://github.com/persmule/amule-dlp.antiLeech/wiki/Building]]
 
 = 使用 amule-dlp =
 运行 aMule, 如果在主日志中会出现"Succeed loading antiLeech", 则说明动态加载的 amule-dlp 已经正常工作了。
