@@ -1,0 +1,42 @@
+#summary 本文将一步步引导您编译、安装 amule-dlp.
+#labels Featured,Phase-Deploy
+
+= 内容介绍 =
+
+本文将一步步引导您编译、安装 amule-dlp.
+
+本文将介绍配置、编译 和 安装 amule-dlp 的步骤，而 下载 和 使用 的细节不是本文要介绍的内容。
+
+
+= 在 debian及其后代上编译安装 =
+
+在开始之前，您需要下载 amule-dlp 的源代码，打开文本终端，并进入 amule-dlp 的源代码目录。
+
+== 安装编译环境 ==
+* 您需要 root 才能进行本步骤（注意命令前的提示符，'#'表示需要root权限；'$'表示一般用户即可执行）。*
+* 如果该发行版收录了amule，您可以使用如下命令：
+ # apt-get build-dep amule
+* 该命令会为您安装所有编译官方版amule所需的包。
+* 否则，您需要手动安装全部依赖包：
+ # apt-get install g++ libcrypto++-dev libgtk2.0-dev libgd2-xpm-dev libgeoip-dev libupnp3-dev zlib1g-dev libwxbase2.8-dev libwxgtk2.8-dev
+如果您需要打开 WebServer 支持，就还需安装 bison 软件包。
+ # apt-get install bison
+
+== 配置源代码 ==
+ $ ./configure --prefix=/usr --disable-debug --enable-optimize --with-denoise-level=3 --enable-upnp --enable-geoip --enable-nls --enable-amule-daemon --enable-amulecmd --disable-webserver --enable-alcc --enable-alc --enable-cas --enable-wxcas --enable-mmap
+您可以根据需要修改这些配置。例如：
+ * 如果您不需要 uPnP 支持，可以把 --enable-upnp 改为 --disable-upnp。
+ * 如果您需要 WebServer 支持，请把 --disable-webserver 改为 --enable-webserver。
+ * 如果您打算调试 amule-dlp，请安装 binutils-dev 或其他提供 libbfd 开发环境的包并添加 --enable-debug 参数。
+
+== 编译 ==
+ $ make
+如果您的计算机有n个 CPU 核心, 那么您可以使用以下命令来充分利用 CPU 的运算能力。
+
+ $ make -jn
+编译需要较长时间，所需时间因计算机的运算能力的不同而有差异。
+
+== 安装 ==
+ # make install
+
+好了，现在您可以执行 _amule_ 或 点击 _应用程序 - 互联网 - aMule_ 来启动 amule-dlp.
