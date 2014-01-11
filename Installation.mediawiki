@@ -25,6 +25,7 @@
 == 配置源代码 ==
 * 原则上版本库中不保存通过程序自动生成的文件，因此您可能会发现源代码目录中并没有 configure 脚本。如果是，在源代码目录中调用 autogen.sh来生成它。
  $ ./autogen.sh
+* 此过程可能需要 autoconf 和 automake ，如果是，则安装它们。
 * 编译过程尽量不要直接在源代码目录中进行，比较简单的方法是在源代码目录下建一个子目录，并在其中调用 configure 及此后的整个编译过程。
  $ /path/to/configure --enable-optimize --with-denoise-level=3 --enable-upnp --enable-geoip --enable-nls --enable-amule-daemon --enable-amulecmd --disable-webserver --enable-alcc --enable-alc --enable-cas --enable-wxcas --enable-mmap
 您可以根据需要修改这些配置。例如：
