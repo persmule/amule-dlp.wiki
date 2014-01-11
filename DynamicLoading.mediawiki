@@ -30,25 +30,25 @@ libantiLeech 代码保存在 [[https://github.com/persmule/amule-dlp.antiLeech]]
 = 使用 amule-dlp =
 运行 aMule, 如果在主日志中会出现"Succeed loading antiLeech", 则说明动态加载的 amule-dlp 已经正常工作了。
 
-在 aMule 的运行中，您可以按以下步骤动态地更换 antiLeech.
+在 aMule 的运行中，您可以按以下步骤动态地更换 libantiLeech.
 
-== 动态替换 antiLeech ==
-首先把原来的 antiLeech.so 删除或移走。然后把新的 antiLeech.so 复制到指定位置。
+== 动态替换 libantiLeech ==
+首先把原来的 libantiLeech.so 删除或移走。然后把新的 libantiLeech.so 复制到指定位置。
 
-*警告：不要直接用新的 antiLeech.so 覆盖旧的版本，这样将会造成 amule-dlp 崩溃。*
+*警告：不要直接用新的 libantiLeech.so 覆盖旧的版本，这样将会造成 amule-dlp 崩溃。*
 
-*Warning: NEVER overwrite antiLeech.so with a newer version. It will cause amule-dlp to crash.*
+*Warning: NEVER overwrite libantiLeech.so with the newer version. It will cause amule-dlp to crash.*
 
-接下来将要让 amule-dlp 重新加载 antiLeech. 您可以通过 amule 的 DLP 设置对话框重新加载 antiLeech, 亦可使用 amulecmd 通过远程控制加载 antiLeech.
+接下来将要让 amule-dlp 重新加载 libantiLeech. 您可以通过 amule 的 DLP 设置对话框重新加载 libantiLeech, 亦可使用 amulecmd 通过远程控制加载 libantiLeech.
 
 下面将详细介绍两种方法。
 
 == 在 aMule 中 ==
-点击“设置”，进入 "DLP" 选项卡，点击“重新加载 antiLeech ”按钮。 amule-dlp 会弹出一个对话框来说明 antiLeech 是否成功加载。
+点击“设置”，进入 "DLP" 选项卡，点击“重新加载 antiLeech ”按钮。 amule-dlp 会弹出一个对话框来说明 libantiLeech 是否成功加载。
 
 == 通过 amulecmd 远程控制 ==
 首先确保您可以使用 amulecmd 连接上 amule 或 amuled. 在 amulecmd$ 提示符下执行以下命令：
  reload antileech
 
-如果成功加载了 antiLeech, amulecmd 会提示操作成功；否则 amulecmd 提示出现未知错误。要在出错时确定出错原因，请在 amulecmd$ 提示符使用以下命令查看 amule-dlp 的日志。
+如果成功加载了 libantiLeech, amulecmd 会提示操作成功；否则 amulecmd 提示出现未知错误。要在出错时确定出错原因，请在 amulecmd$ 提示符使用以下命令查看 amule-dlp 的日志。
  show log
