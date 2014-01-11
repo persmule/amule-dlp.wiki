@@ -33,7 +33,7 @@ libantiLeech 代码保存在 [[https://github.com/persmule/amule-dlp.antiLeech]]
 在 aMule 的运行中，您可以按以下步骤动态地更换 antiLeech.
 
 == 动态替换 antiLeech ==
-首先把原来的 antiLeech.so 从安装位置删除或移除。然后把新的 antiLeech.so 复制到指定位置。
+首先把原来的 antiLeech.so 删除或移走。然后把新的 antiLeech.so 复制到指定位置。
 
 *警告：不要直接用新的 antiLeech.so 覆盖旧的版本，这样将会造成 amule-dlp 崩溃。*
 
