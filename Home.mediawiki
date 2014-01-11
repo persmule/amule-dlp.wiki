@@ -7,9 +7,9 @@ Dynamic Leech Protection(DLP) is a part of eMule Xtreme Mod at first. This proje
 最新版本
 
 源代码请使用git复制到您自己的机器上使用，安装指南在Pages中。
-更多下载和帮助请看Wiki.
+更多帮助请看Wiki.
 
 Last Release
 
-The source of last release and Installation Guide is on the right.
-For more downloads or helps, please refers to Downloads and Wiki. 
+Please use git to clone the source of last release. Installation Guide is on the ”Pages“ section.
+For helps, please refers to Wiki. 
