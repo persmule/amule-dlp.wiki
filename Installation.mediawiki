@@ -36,6 +36,11 @@
 ** 详见：
  $ /path/to/configure --help
 
+** 编译过程需要一个未被包含在主源码树中，但被debian收录的文件amule.xpm：
+ $ ln -s $(srcdir)/debian/amule-32.xpm /path/to/build/amule.xpm
+
+** 如有需要，可使用debian/rules来打包。
+
 == 编译 ==
  $ make
 如果您的计算机有n个CPU核心，则可以使用以下命令来充分利用CPU的运算能力：
