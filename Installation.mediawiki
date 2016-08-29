@@ -17,7 +17,7 @@
  # apt-get build-dep amule
 该命令会为您安装所有编译官方版 aMule 所需的包
 * 否则，您需要手动安装全部依赖包：
- # apt-get install g++ libcrypto++-dev libgtk2.0-dev libgd2-xpm-dev libgeoip-dev libupnp3-dev zlib1g-dev libwxbase2.8-dev libwxgtk2.8-dev
+ # apt-get install g++ libcrypto++-dev libgtk2.0-dev libgd2-xpm-dev libgeoip-dev libupnp3-dev zlib1g-dev libwxgtk3.0-dev libboost-dev libboost-system-dev
 如果您需要打开 WebServer 支持，就还需安装 bison 软件包：
  # apt-get install bison
 
