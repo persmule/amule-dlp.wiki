@@ -27,7 +27,7 @@
  $ ./autogen.sh
 此过程可能需要 autoconf 和 automake 以及 flex 如果是，则安装它们。
 * 编译过程尽量不要直接在源代码目录中进行，比较简单的方法是在源代码目录下建一个子目录，并在其中调用 configure 及此后的整个编译过程：
- $ /path/to/configure --enable-optimize --with-denoise-level=3 --enable-upnp --enable-geoip --enable-nls --enable-amule-daemon --enable-amulecmd --disable-webserver --enable-alcc --enable-alc --enable-cas --enable-wxcas --enable-mmap
+ $ /path/to/configure --enable-optimize --with-denoise-level=3 --enable-upnp --enable-geoip --enable-nls --enable-amule-daemon --enable-amulecmd --disable-webserver --enable-alcc --enable-alc --enable-cas --enable-wxcas --enable-mmap --with-boost
 * 您可以根据需要修改这些配置。例如：
 ** 安装位置通过 --prefix 来指定（默认为 /usr/local ）
 ** 如果您不需要 uPnP 支持，可以把 --enable-upnp 改为 --disable-upnp
