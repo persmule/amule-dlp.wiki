@@ -18,6 +18,8 @@
 该命令会为您安装所有编译官方版 aMule 所需的包
 * 否则，您需要手动安装全部依赖包：
  # apt-get install g++ libcrypto++-dev libgtk2.0-dev libgd2-xpm-dev libgeoip-dev libupnp3-dev zlib1g-dev libwxgtk3.0-dev libboost-dev libboost-system-dev
+* 与上游 amule 不同，amule-dlp 现已调整为不再版本管理可在编译过程中自动生成的“源”文件（主要是各种 Scanner），因此需要安装一个 lex 来生成它们（这一点在上游是可选的，但在这里则是必须的）：
+ # apt-get install flex
 如果您需要打开 WebServer 支持，就还需安装 bison 软件包：
  # apt-get install bison
 
